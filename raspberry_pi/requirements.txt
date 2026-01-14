@@ -1,0 +1,10 @@
+# Fall Detection System - Python Dependencies
+# Install with: pip3 install -r requirements.txt
+
+# Core dependencies
+numpy>=1.19.0
+requests>=2.25.0
+pyserial>=3.5
+
+# For Raspberry Pi (ARM):
+tflite-runtime>=2.5.0
